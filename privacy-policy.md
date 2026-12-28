@@ -4,7 +4,7 @@
 
 Last updated: 2026-12-28. Contact: dmytro.husar@gmail.com
 
-PetCraft Buddy is a pet care diary. It works without sign-up: everything you write stays on your phone. There are no ads or analytics, and we do not sell data.
+PetCraft Buddy is a pet care diary. It works without sign-up. In the normal mode, entries stay on your phone unless you sign in and sync them. There are no ads or analytics, and we do not sell data.
 
 ### When you sign in with Google
 
@@ -15,6 +15,14 @@ Signing in is optional and is needed to keep a copy of the diary and to share a 
 - tasks, schedules, marks with their notes, vaccinations and procedures.
 
 The server is run for us by Supabase, which processes the data on our behalf. Google handles the sign-in. Data is encrypted in transit.
+
+### Demo mode
+
+Demo mode lets reviewers try shared care without a Google account. Each demo role has a separate local diary and an anonymous Supabase session. Entries and photos added in demo mode can be synchronized to our server and shared with the caregiver invited by the demo owner. Do not enter real personal information in demo mode.
+
+Demo sessions are scheduled for cleanup after 24 hours. The cleanup removes the demo account and its associated server data and photos. Cleanup can take longer if processing is delayed. Demo data stored on the phone remains on the device until it is removed or the app is uninstalled.
+
+To prevent abuse when starting a demo session, we use Cloudflare Turnstile. Cloudflare processes technical signals that include the IP address, browser information and TLS fingerprint. See the [Cloudflare Turnstile privacy notice](https://www.cloudflare.com/turnstile-privacy-policy/).
 
 ### Who sees it
 
@@ -38,7 +46,7 @@ The app is not directed at children under 13.
 
 Оновлено: 28.12.2026. Контакт: dmytro.husar@gmail.com
 
-PetCraft Buddy — щоденник догляду за улюбленцем. Він працює без реєстрації: усе записане лишається на телефоні. Реклами й аналітики немає, дані ми не продаємо.
+PetCraft Buddy — щоденник догляду за улюбленцем. Він працює без реєстрації. У звичайному режимі записи залишаються на телефоні, доки ви не ввійдете в акаунт і не синхронізуєте їх. Реклами й аналітики немає, дані ми не продаємо.
 
 ### Коли ви входите через Google
 
@@ -49,6 +57,14 @@ PetCraft Buddy — щоденник догляду за улюбленцем. В
 - справи, розклади, відмітки з примітками, вакцинації та процедури.
 
 Сервер для нас забезпечує Supabase, який обробляє дані за нашим дорученням. Вхід виконує Google. Під час передачі дані зашифровані.
+
+### Деморежим
+
+Деморежим дає змогу перевірити спільний догляд без акаунта Google. Кожна демороль має окремий локальний щоденник і анонімну сесію Supabase. Додані в деморежимі записи й фото можуть синхронізуватися з нашим сервером і передаватися доглядальнику, якого запросив демовласник. Не вводьте в деморежимі справжні особисті дані.
+
+Демосесії заплановані до очищення через 24 години. Під час очищення видаляються демоакаунт і пов'язані з ним дані та фото на сервері. Очищення може тривати довше в разі затримки обробки. Дані деморежиму на телефоні залишаються на пристрої до їх видалення або видалення додатка.
+
+Щоб запобігти зловживанням під час запуску демосесії, ми використовуємо Cloudflare Turnstile. Cloudflare обробляє технічні сигнали, зокрема IP-адресу, інформацію про браузер і відбиток TLS. Докладніше в [повідомленні Cloudflare про конфіденційність Turnstile](https://www.cloudflare.com/turnstile-privacy-policy/).
 
 ### Хто це бачить
 
