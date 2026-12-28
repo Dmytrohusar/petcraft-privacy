@@ -28,6 +28,10 @@ To prevent abuse when starting a demo session, we use Cloudflare Turnstile. Clou
 
 The pet's owner and the caregivers the owner invites by code. A caregiver sees that pet's profile and diary, and the owner and caregivers see each other's names. The owner can remove a caregiver at any time, and a caregiver can leave.
 
+### Reports and blocking
+
+You can report shared content or a participant and block a participant. We store the report text, the reporting account, the shared pet, any reported participant, the date and its review status so we can review the report and enforce the content rules. Reports are deleted when the reporting account is deleted. A block stores the accounts involved and the blocked participant's name until the block or an account is deleted. Blocking ends affected shared access; it cannot erase copies already saved on another person's device.
+
 ### Reminders and photos
 
 Reminders are scheduled on your phone. The app opens only the photo you pick.
@@ -69,6 +73,10 @@ PetCraft Buddy — щоденник догляду за улюбленцем. В
 ### Хто це бачить
 
 Власник улюбленця та доглядальники, яких власник запросив кодом. Доглядальник бачить профіль і щоденник цього улюбленця; власник і доглядальники бачать імена одне одного. Власник може будь-коли забрати доступ, а доглядальник — припинити догляд.
+
+### Скарги та блокування
+
+Ви можете поскаржитися на спільний вміст чи учасника та заблокувати учасника. Щоб розглянути скаргу й застосувати правила користування, ми зберігаємо текст скарги, акаунт заявника, спільного улюбленця, вказаного учасника, якщо його обрано, дату та статус розгляду. Скарги видаляються разом з акаунтом заявника. Для блокування ми зберігаємо дані обох акаунтів та ім'я заблокованого учасника до скасування блокування або видалення одного з акаунтів. Блокування припиняє відповідний спільний доступ, але не може стерти копії, які інша людина вже зберегла на своєму пристрої.
 
 ### Нагадування та фото
 
